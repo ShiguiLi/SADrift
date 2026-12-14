@@ -1,0 +1,80 @@
+{
+  "protocol": {
+    "model": "SiT-XL/2",
+    "dataset": "ImageNet-256",
+    "samples_per_case": 50000,
+    "seed": 2,
+    "gpus": 1,
+    "batch_size": 3125,
+    "cfg_scale": 1.5,
+    "nodes": [
+      5,
+      20
+    ],
+    "paired_cfg_nfe": [
+      8,
+      38
+    ]
+  },
+  "rows": [
+    {
+      "method": "SADrift",
+      "nodes": 5,
+      "paired_cfg_nfe": 8,
+      "metrics": {
+        "Inception Score": 185.05215454101562,
+        "FID": 8.301280051862761,
+        "sFID": 14.177986391811032,
+        "Precision": 0.71302,
+        "Recall": 0.549
+      },
+      "evidence": "Historical result records cross-checked with evaluation logs"
+    },
+    {
+      "method": "SADrift+OU",
+      "nodes": 5,
+      "paired_cfg_nfe": 8,
+      "metrics": {
+        "Inception Score": 184.5550537109375,
+        "FID": 8.3060559602485,
+        "sFID": 14.23236775891803,
+        "Precision": 0.71456,
+        "Recall": 0.5415
+      },
+      "evidence": "Historical result records cross-checked with evaluation logs"
+    },
+    {
+      "method": "SADrift",
+      "nodes": 20,
+      "paired_cfg_nfe": 38,
+      "metrics": {
+        "Inception Score": 265.9664611816406,
+        "FID": 1.8903810402571821,
+        "sFID": 4.538107169404952,
+        "Precision": 0.80908,
+        "Recall": 0.6071
+      },
+      "evidence": "Historical result records cross-checked with evaluation logs"
+    },
+    {
+      "method": "SADrift+OU",
+      "nodes": 20,
+      "paired_cfg_nfe": 38,
+      "metrics": {
+        "Inception Score": 265.4099426269531,
+        "FID": 1.8874520455108268,
+        "sFID": 4.54030239454255,
+        "Precision": 0.80876,
+        "Recall": 0.6049
+      },
+      "evidence": "Historical result records cross-checked with evaluation logs"
+    }
+  ],
+  "paper_protocol_equivalence_verified": false,
+  "ps02_probe": {
+    "n20_first_calibration_clipping": 0.32594,
+    "n20_second_calibration_clipping": 0.3395,
+    "n20_last_calibration_clipping": 8e-05,
+    "interpretation": "Early clipping is substantial; no unbiased or uniformly low-variance claim"
+  }
+}

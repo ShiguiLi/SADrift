@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sadrift-interface"
+version = "0.2.0"
+description = "SADrift: inference-time self-aligned drift for SiT-XL/2"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "src/sadrift/_sit_backend/SiT_LICENSE.txt"]
+authors = [{name = "Shigui Li"}]
+dependencies = ["torch>=2.2"]
+
+[project.optional-dependencies]
+sit = ["diffusers>=0.35", "timm>=0.9", "numpy", "Pillow", "tqdm"]
+dev = ["numpy", "Pillow", "build", "wheel"]
+
+[project.urls]
+Repository = "https://github.com/ShiguiLi/SADrift"
+Paper = "https://arxiv.org/abs/2612.11580"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["sadrift", "sadrift.*"]
+
+[tool.setuptools.package-data]
+"sadrift._sit_backend" = ["SiT_LICENSE.txt"]
+

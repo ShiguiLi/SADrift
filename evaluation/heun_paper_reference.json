@@ -1,0 +1,37 @@
+{
+  "source": {
+    "paper": "Inference-Time Self-Aligned Drift for Few-Step Flow Matching",
+    "url": "https://arxiv.org/abs/2612.11580",
+    "table": "Table 1, Baseline (Heun2) rows",
+    "model": "SiT-XL/2",
+    "dataset": "ImageNet-256",
+    "reported_budget_column": "NFE",
+    "note": "The chart retains the paper's reported 5/20 labels. Exact correspondence to the released code's endpoint-inclusive nodes has not been verified."
+  },
+  "remeasured_with_released_code": false,
+  "execution_protocol_equivalence_verified": false,
+  "rows": [
+    {
+      "method": "Heun (paper reference)",
+      "reported_steps": 5,
+      "metrics": {
+        "Inception Score": 148.39,
+        "FID": 14.64,
+        "sFID": 22.11,
+        "Precision": 0.6590,
+        "Recall": 0.5155
+      }
+    },
+    {
+      "method": "Heun (paper reference)",
+      "reported_steps": 20,
+      "metrics": {
+        "Inception Score": 250.65,
+        "FID": 2.20,
+        "sFID": 4.73,
+        "Precision": 0.8009,
+        "Recall": 0.6000
+      }
+    }
+  ]
+}

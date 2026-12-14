@@ -1,0 +1,172 @@
+{
+  "format": "sadrift-frozen-import-relocation-v1",
+  "rewrites": [
+    [
+      "from difa_adapter.",
+      "from sadrift._sit_backend.difa_adapter."
+    ],
+    [
+      "from difa.",
+      "from sadrift._sit_backend.difa."
+    ],
+    [
+      "from difa import",
+      "from sadrift._sit_backend.difa import"
+    ],
+    [
+      "from .gp_sampling import ObservationTap",
+      "from .observation import ObservationTap"
+    ]
+  ],
+  "files": [
+    {
+      "path": "src/sadrift/_sit_backend/algorithm/__init__.py",
+      "original_path": "sadrift/__init__.py",
+      "original_sha256": "646bf8aeee3035f3126a1acd9f397107abf4684461253dc2e13535633fea6553",
+      "public_sha256": "646bf8aeee3035f3126a1acd9f397107abf4684461253dc2e13535633fea6553",
+      "change": "byte-identical",
+      "non_import_ast_identical": true
+    },
+    {
+      "path": "src/sadrift/_sit_backend/algorithm/gp_adapter.py",
+      "original_path": "sadrift/gp_adapter.py",
+      "original_sha256": "e97cca2adb5603c9a88366bcb5282ad90b697e5ec0f926068d8efcbfb7d8b2ad",
+      "public_sha256": "3e505a580778ddb080a6c1315f5b9dbf60037b6ce4fe39a800f9963dfdff298f",
+      "change": "namespace imports only",
+      "non_import_ast_identical": true
+    },
+    {
+      "path": "src/sadrift/_sit_backend/algorithm/gp_registry.py",
+      "original_path": "sadrift/gp_registry.py",
+      "original_sha256": "ca23e5a80c1670d8cb499761991e34df4c3aae68f85e3f48c18bb9b7c5be76e8",
+      "public_sha256": "ca23e5a80c1670d8cb499761991e34df4c3aae68f85e3f48c18bb9b7c5be76e8",
+      "change": "byte-identical",
+      "non_import_ast_identical": true
+    },
+    {
+      "path": "src/sadrift/_sit_backend/algorithm/ps_core.py",
+      "original_path": "sadrift/ps_core.py",
+      "original_sha256": "2ba2bf36e57d996690550b550c2b3d476c2ca775716ea28204ab4dcaf90fc3a6",
+      "public_sha256": "2ba2bf36e57d996690550b550c2b3d476c2ca775716ea28204ab4dcaf90fc3a6",
+      "change": "byte-identical",
+      "non_import_ast_identical": true
+    },
+    {
+      "path": "src/sadrift/_sit_backend/algorithm/ps_registry.py",
+      "original_path": "sadrift/ps_registry.py",
+      "original_sha256": "8c3b96e77802f9d6082392bd4f986feba3166ece76da768e207d24334c8e9ea5",
+      "public_sha256": "8c3b96e77802f9d6082392bd4f986feba3166ece76da768e207d24334c8e9ea5",
+      "change": "byte-identical",
+      "non_import_ast_identical": true
+    },
+    {
+      "path": "src/sadrift/_sit_backend/algorithm/ps_sampling.py",
+      "original_path": "sadrift/ps_sampling.py",
+      "original_sha256": "0957f7a6cc08fa987a504f0527156dd074a7987186a3c7bafdc31b71f493a041",
+      "public_sha256": "de83030884a88592c5ef1ff7285c50207534b17fc470dfb5995c35502c5bc0b5",
+      "change": "namespace imports and observation-tap module relocation only",
+      "non_import_ast_identical": true
+    },
+    {
+      "path": "src/sadrift/_sit_backend/algorithm/recipes.py",
+      "original_path": "sadrift/recipes.py",
+      "original_sha256": "292e9b998411a38e0983222e2b523f918a3e8ddbb5a18107137a69db946a908f",
+      "public_sha256": "292e9b998411a38e0983222e2b523f918a3e8ddbb5a18107137a69db946a908f",
+      "change": "byte-identical",
+      "non_import_ast_identical": true
+    },
+    {
+      "path": "src/sadrift/_sit_backend/algorithm/stage_drift.py",
+      "original_path": "sadrift/stage_drift.py",
+      "original_sha256": "6238abadfdd35910d2b49f2636fb1d7ff0120ef47ab2fbd4bed6c22deda1058a",
+      "public_sha256": "6238abadfdd35910d2b49f2636fb1d7ff0120ef47ab2fbd4bed6c22deda1058a",
+      "change": "byte-identical",
+      "non_import_ast_identical": true
+    },
+    {
+      "path": "src/sadrift/_sit_backend/algorithm/window_branch.py",
+      "original_path": "sadrift/window_branch.py",
+      "original_sha256": "e6b486a7adb9a4956b1fdb999159b0af0b99eca02079be6b1373d252c0edce6d",
+      "public_sha256": "1aa6935b51ee5242d12ae16c75afd109ec827fdb1f8c2b189b5d4da23c0f56a0",
+      "change": "namespace imports only",
+      "non_import_ast_identical": true
+    },
+    {
+      "path": "src/sadrift/_sit_backend/difa/__init__.py",
+      "original_path": "difa/__init__.py",
+      "original_sha256": "2e4610357e888cc06bb670556c71d9357382df2311880699a256db862fa0dee6",
+      "public_sha256": "2e4610357e888cc06bb670556c71d9357382df2311880699a256db862fa0dee6",
+      "change": "byte-identical",
+      "non_import_ast_identical": true
+    },
+    {
+      "path": "src/sadrift/_sit_backend/difa/core.py",
+      "original_path": "difa/core.py",
+      "original_sha256": "5039c1cbc7d9ee52bbfb301f4d7cc264ede1885298289287c0ddeea7d7c64d0e",
+      "public_sha256": "5039c1cbc7d9ee52bbfb301f4d7cc264ede1885298289287c0ddeea7d7c64d0e",
+      "change": "byte-identical",
+      "non_import_ast_identical": true
+    },
+    {
+      "path": "src/sadrift/_sit_backend/difa/guidance4.py",
+      "original_path": "difa/guidance4.py",
+      "original_sha256": "0d7082b21d07409ab013ae953557496d88b69e36ea6d16512b61008e3da124ff",
+      "public_sha256": "0d7082b21d07409ab013ae953557496d88b69e36ea6d16512b61008e3da124ff",
+      "change": "byte-identical",
+      "non_import_ast_identical": true
+    },
+    {
+      "path": "src/sadrift/_sit_backend/difa/history.py",
+      "original_path": "difa/history.py",
+      "original_sha256": "8a14a259c89da267fea56af72c01f9a3ebb89c46634ad9870e199e8e88cc406a",
+      "public_sha256": "8a14a259c89da267fea56af72c01f9a3ebb89c46634ad9870e199e8e88cc406a",
+      "change": "byte-identical",
+      "non_import_ast_identical": true
+    },
+    {
+      "path": "src/sadrift/_sit_backend/difa/unified.py",
+      "original_path": "difa/unified.py",
+      "original_sha256": "653af61dd38a12e0c4c9e0f0c54ce6eeea7e2091e8a648ef1a5493a3721d0ef3",
+      "public_sha256": "653af61dd38a12e0c4c9e0f0c54ce6eeea7e2091e8a648ef1a5493a3721d0ef3",
+      "change": "byte-identical",
+      "non_import_ast_identical": true
+    },
+    {
+      "path": "src/sadrift/_sit_backend/difa/universal4.py",
+      "original_path": "difa/universal4.py",
+      "original_sha256": "01370fed641d461108b696a1b25e60acff5b59462402db80a60b562d7651abd6",
+      "public_sha256": "01370fed641d461108b696a1b25e60acff5b59462402db80a60b562d7651abd6",
+      "change": "byte-identical",
+      "non_import_ast_identical": true
+    },
+    {
+      "path": "src/sadrift/_sit_backend/difa_adapter/__init__.py",
+      "original_path": "SiT/difa_adapter/__init__.py",
+      "original_sha256": "9fb4910523da0d005ecf31e0d9b528b6adbd617ae94352d1b98346028a20eb89",
+      "public_sha256": "9fb4910523da0d005ecf31e0d9b528b6adbd617ae94352d1b98346028a20eb89",
+      "change": "byte-identical",
+      "non_import_ast_identical": true
+    },
+    {
+      "path": "src/sadrift/_sit_backend/difa_adapter/guidance4.py",
+      "original_path": "SiT/difa_adapter/guidance4.py",
+      "original_sha256": "f41e113142caaf017da95a75e3a73e2077bce5789b4954beb29d2354928e1676",
+      "public_sha256": "829d78a745f9417b25925a867eac764a2a153d43c0e917b9793724624e860ad8",
+      "change": "namespace imports only",
+      "non_import_ast_identical": true
+    },
+    {
+      "path": "src/sadrift/_sit_backend/difa_adapter/sit.py",
+      "original_path": "SiT/difa_adapter/sit.py",
+      "original_sha256": "5536d3d20122ef7346f34cb08b686124856394d683d894adb79b387d210a85ed",
+      "public_sha256": "b1acdda89de1a3cb141478c031aea2a6bf3f98da29c47f5c9239a86b1b3b1b6d",
+      "change": "namespace imports only",
+      "non_import_ast_identical": true
+    }
+  ],
+  "historical_inputs_modified": false,
+  "standalone_archived_sampler_included": false,
+  "observation_tap_class_ast_sha256": "4e5899571d17111471c79f2ba38ce4008909acdbcf01bce8d353aad6cdc59680",
+  "observation_tap_class_source_sha256": "bd1f2462622132b79f9471efe6c5e05f2e47847f7d8392e0bed7381db84841a5",
+  "observation_tap_class_ast_python": "3.12"
+}

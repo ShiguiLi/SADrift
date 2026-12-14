@@ -1,0 +1,292 @@
+{
+  "release": "0.2.0",
+  "documentation_revision": 5,
+  "archive_root": "SADrift",
+  "hash_algorithm": "SHA256",
+  "self_excluded": "RELEASE_MANIFEST.json",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 295,
+      "sha256": "1f06b095378a625b337d1d5c46a7c25b3d93a466cb989100615a9f077ac54e99"
+    },
+    {
+      "path": ".github/workflows/tests.yml",
+      "bytes": 630,
+      "sha256": "5e09034bf3c497ffa614ee62183442ef08ab9ddc0ac10c33593a47d36156f9e2"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 286,
+      "sha256": "dd1b1e8aa27d42dfda60018f583c7fd97d9cebf7cf9366ffcfe22179171d0643"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 912,
+      "sha256": "123a846896b9c4f1cd122bed3931afefd4471e61e24ed54e69381377e33e7821"
+    },
+    {
+      "path": "docs/DIRECTORY_TREE.md",
+      "bytes": 3207,
+      "sha256": "13b76fcb48b741c758406d534834d2b39d79307641a8cf490fcdb17a3435a0f3"
+    },
+    {
+      "path": "docs/images/NeurIPS-logo.svg",
+      "bytes": 34548,
+      "sha256": "f737d983c784688d23e0298f6ef27157d914f1e7f68620cfc58dce16d3efd00e"
+    },
+    {
+      "path": "docs/images/SADrift-FID-vs-Steps.svg",
+      "bytes": 11746,
+      "sha256": "67be578c3a699bace92be3c0dbd3f8dad41fd8562b4201fb162fcd43ef292ce9"
+    },
+    {
+      "path": "docs/INTERFACES.md",
+      "bytes": 699,
+      "sha256": "92e47f675440c0078de33f961ad477c93b2edd0e5981cb6d3393c87faebc4066"
+    },
+    {
+      "path": "docs/METHODS.md",
+      "bytes": 3003,
+      "sha256": "d01a6c60ac8b7332d13de8c9f5731a5130596100dbbec3c8fe48d93050724976"
+    },
+    {
+      "path": "docs/RELEASE_CHECKS.md",
+      "bytes": 1734,
+      "sha256": "1c3c37a5eedd2b659115e0a85040491b59852d03ded59e4f2a756d77b9269b20"
+    },
+    {
+      "path": "docs/REPRODUCIBILITY.md",
+      "bytes": 4994,
+      "sha256": "6f9af4090019d683b6c3dedfa9359c3e7c3caa26427baee00df772a61d0066bf"
+    },
+    {
+      "path": "evaluation/heun_paper_reference.json",
+      "bytes": 1039,
+      "sha256": "99a6811040ea278284dd46d72d7b1df492ae4b1c06751070fe98554fe6f83f5b"
+    },
+    {
+      "path": "evaluation/sit_metrics.json",
+      "bytes": 2065,
+      "sha256": "b2ae0b1220ca1428104d0856f031679e0280c70f2baed253558d3c065797c79e"
+    },
+    {
+      "path": "examples/evaluate_sit.py",
+      "bytes": 1263,
+      "sha256": "53fd5a89a0b485492a85f17b33b0f4bf3e407efcf045f1b6d38612bd75af5639"
+    },
+    {
+      "path": "examples/sit_imagenet256.py",
+      "bytes": 4638,
+      "sha256": "c8e9b8271cd5a00521aecf9bef4e1862ffe9ced65a4fe042eb6f824a76965fd1"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1066,
+      "sha256": "0a8a22bc45492eb3966deb9d81d2132bfb3287d63479710d1ee1c970d4d1c320"
+    },
+    {
+      "path": "MANIFEST.in",
+      "bytes": 367,
+      "sha256": "20271487699f7f15273a216ad0e8e364104631b973ed0fc7f384aed960014b32"
+    },
+    {
+      "path": "provenance/frozen_sources.json",
+      "bytes": 7723,
+      "sha256": "f37fbce0f143965c019141182f78b153d8a332a0496f435a97a1407668d1fda5"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 836,
+      "sha256": "ca7cca7b834bc10a81c5993525f684dc41e3063e6cb865ac3e42c8c3fa90d762"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8560,
+      "sha256": "81dace68c8e6fe343cc079062ff0403edf0cee58e2e865e0e341e30d30f4b0e4"
+    },
+    {
+      "path": "scripts/check_release.py",
+      "bytes": 3911,
+      "sha256": "e4e6730d3d036f0db4cea3cb0dbc874b56b81ee442a531133181d4b15a1fdcfc"
+    },
+    {
+      "path": "scripts/plot_sit_metrics.py",
+      "bytes": 5538,
+      "sha256": "99f4b2498d629d5cdf033f9af88412477d42fc730531392b053793014b5225bd"
+    },
+    {
+      "path": "scripts/update_manifest.py",
+      "bytes": 1274,
+      "sha256": "07b4c37b627c65f4a82ca7f7dd1c7e72fdc7e1b07decd1f0a6746b7692687c79"
+    },
+    {
+      "path": "src/sadrift/__init__.py",
+      "bytes": 194,
+      "sha256": "c8b74c58bf83bf35d114cff219060712564319f51568c3f0a95c79cfcafa6681"
+    },
+    {
+      "path": "src/sadrift/_sit_backend/__init__.py",
+      "bytes": 37,
+      "sha256": "e83cf03b07b390ff8d045dc9ca6632f2589091de58f778928d0823d4554dfd30"
+    },
+    {
+      "path": "src/sadrift/_sit_backend/algorithm/__init__.py",
+      "bytes": 57,
+      "sha256": "646bf8aeee3035f3126a1acd9f397107abf4684461253dc2e13535633fea6553"
+    },
+    {
+      "path": "src/sadrift/_sit_backend/algorithm/gp_adapter.py",
+      "bytes": 5671,
+      "sha256": "3e505a580778ddb080a6c1315f5b9dbf60037b6ce4fe39a800f9963dfdff298f"
+    },
+    {
+      "path": "src/sadrift/_sit_backend/algorithm/gp_registry.py",
+      "bytes": 1217,
+      "sha256": "ca23e5a80c1670d8cb499761991e34df4c3aae68f85e3f48c18bb9b7c5be76e8"
+    },
+    {
+      "path": "src/sadrift/_sit_backend/algorithm/observation.py",
+      "bytes": 442,
+      "sha256": "107c4e8a20f2a867e39300548c062269be2937535d85323740fdff618373f5a2"
+    },
+    {
+      "path": "src/sadrift/_sit_backend/algorithm/ps_core.py",
+      "bytes": 4300,
+      "sha256": "2ba2bf36e57d996690550b550c2b3d476c2ca775716ea28204ab4dcaf90fc3a6"
+    },
+    {
+      "path": "src/sadrift/_sit_backend/algorithm/ps_registry.py",
+      "bytes": 1448,
+      "sha256": "8c3b96e77802f9d6082392bd4f986feba3166ece76da768e207d24334c8e9ea5"
+    },
+    {
+      "path": "src/sadrift/_sit_backend/algorithm/ps_sampling.py",
+      "bytes": 8693,
+      "sha256": "de83030884a88592c5ef1ff7285c50207534b17fc470dfb5995c35502c5bc0b5"
+    },
+    {
+      "path": "src/sadrift/_sit_backend/algorithm/recipes.py",
+      "bytes": 1625,
+      "sha256": "292e9b998411a38e0983222e2b523f918a3e8ddbb5a18107137a69db946a908f"
+    },
+    {
+      "path": "src/sadrift/_sit_backend/algorithm/stage_drift.py",
+      "bytes": 6295,
+      "sha256": "6238abadfdd35910d2b49f2636fb1d7ff0120ef47ab2fbd4bed6c22deda1058a"
+    },
+    {
+      "path": "src/sadrift/_sit_backend/algorithm/window_branch.py",
+      "bytes": 5446,
+      "sha256": "1aa6935b51ee5242d12ae16c75afd109ec827fdb1f8c2b189b5d4da23c0f56a0"
+    },
+    {
+      "path": "src/sadrift/_sit_backend/difa/__init__.py",
+      "bytes": 305,
+      "sha256": "2e4610357e888cc06bb670556c71d9357382df2311880699a256db862fa0dee6"
+    },
+    {
+      "path": "src/sadrift/_sit_backend/difa/core.py",
+      "bytes": 5133,
+      "sha256": "5039c1cbc7d9ee52bbfb301f4d7cc264ede1885298289287c0ddeea7d7c64d0e"
+    },
+    {
+      "path": "src/sadrift/_sit_backend/difa/guidance4.py",
+      "bytes": 13710,
+      "sha256": "0d7082b21d07409ab013ae953557496d88b69e36ea6d16512b61008e3da124ff"
+    },
+    {
+      "path": "src/sadrift/_sit_backend/difa/history.py",
+      "bytes": 1268,
+      "sha256": "8a14a259c89da267fea56af72c01f9a3ebb89c46634ad9870e199e8e88cc406a"
+    },
+    {
+      "path": "src/sadrift/_sit_backend/difa/unified.py",
+      "bytes": 7197,
+      "sha256": "653af61dd38a12e0c4c9e0f0c54ce6eeea7e2091e8a648ef1a5493a3721d0ef3"
+    },
+    {
+      "path": "src/sadrift/_sit_backend/difa/universal4.py",
+      "bytes": 13733,
+      "sha256": "01370fed641d461108b696a1b25e60acff5b59462402db80a60b562d7651abd6"
+    },
+    {
+      "path": "src/sadrift/_sit_backend/difa_adapter/__init__.py",
+      "bytes": 156,
+      "sha256": "9fb4910523da0d005ecf31e0d9b528b6adbd617ae94352d1b98346028a20eb89"
+    },
+    {
+      "path": "src/sadrift/_sit_backend/difa_adapter/guidance4.py",
+      "bytes": 7197,
+      "sha256": "829d78a745f9417b25925a867eac764a2a153d43c0e917b9793724624e860ad8"
+    },
+    {
+      "path": "src/sadrift/_sit_backend/difa_adapter/sit.py",
+      "bytes": 6397,
+      "sha256": "b1acdda89de1a3cb141478c031aea2a6bf3f98da29c47f5c9239a86b1b3b1b6d"
+    },
+    {
+      "path": "src/sadrift/_sit_backend/model.py",
+      "bytes": 14984,
+      "sha256": "677cfa2cf5a7db122abd014d6d92d7ac5f39745f571773a6adcc26c7d2f33d89"
+    },
+    {
+      "path": "src/sadrift/_sit_backend/packing.py",
+      "bytes": 1692,
+      "sha256": "7028b905dd6e6120d65c98d138c1232a91a85528bd502484902078efdcd16ec7"
+    },
+    {
+      "path": "src/sadrift/_sit_backend/SiT_LICENSE.txt",
+      "bytes": 1107,
+      "sha256": "98d5cea9c8ead20362a25feca7268effc2dd31baabdfe45c20d09020ab41e7b4"
+    },
+    {
+      "path": "src/sadrift/heun_stage.py",
+      "bytes": 386,
+      "sha256": "5563723cce790436dbb16e806ee4fea7a2ef9e97add89da06e5b35e4a0af2970"
+    },
+    {
+      "path": "src/sadrift/sit.py",
+      "bytes": 3031,
+      "sha256": "4b624108771f63b234a3d2d4a57b07b170abf12a0338aedbecdcbcd862205aee"
+    },
+    {
+      "path": "tests/_reference_worker.py",
+      "bytes": 1167,
+      "sha256": "f3b68b0ac978d6d71a61fc29e72069b427fc68a585bed202203385d16a0674d2"
+    },
+    {
+      "path": "tests/parity_fixture.py",
+      "bytes": 807,
+      "sha256": "86e39b3682f9141795b89d4d558770f046bdd82dd2fd6f2f35090d219b9e7b1f"
+    },
+    {
+      "path": "tests/sit_oracle.py",
+      "bytes": 10106,
+      "sha256": "087a995386a97da81c123091b0b26578456da3b3dd17906692d25da8196cf58e"
+    },
+    {
+      "path": "tests/test_sit_equations.py",
+      "bytes": 8637,
+      "sha256": "0cba773c68af384b8e2f899a7373592944139601ead270a3f721ed8e955a5f45"
+    },
+    {
+      "path": "tests/test_sit_parity.py",
+      "bytes": 5190,
+      "sha256": "bdd10f15e5b1cf99db4c7968cb135d8aa3a4080918368a2922120a601c9e7236"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 913,
+      "sha256": "4cb443b6175929840d86c92e42049914be9abc73b227e04ba85761ce77d96025"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 2559,
+      "sha256": "ec4a821c4df8639cd1f54eadbb9308934588d870568014986aea562ad3d999e6"
+    }
+  ],
+  "total_files_excluding_self": 56,
+  "total_bytes_excluding_self": 241434,
+  "release_scope": "SiT-XL/2 ImageNet-256"
+}

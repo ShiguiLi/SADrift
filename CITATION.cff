@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Please cite the SADrift paper when using this software."
+title: "SADrift"
+type: software
+version: 0.2.0
+date-released: 2026-12-14
+license: MIT
+repository-code: "https://github.com/ShiguiLi/SADrift"
+authors:
+  - family-names: Li
+    given-names: Shigui
+preferred-citation:
+  type: conference-paper
+  title: "Inference-Time Self-Aligned Drift for Few-Step Flow Matching"
+  collection-title: "The Fortieth Annual Conference on Neural Information Processing Systems"
+  year: 2026
+  url: "https://openreview.net/forum?id=6ZIc3ymky8"
+  authors:
+    - family-names: Li
+      given-names: Shigui
+    - family-names: Xu
+      given-names: Jian
+    - family-names: Chen
+      given-names: Wei
+    - family-names: Yang
+      given-names: Junmei
+    - family-names: Wang
+      given-names: Fei
+    - family-names: Zhou
+      given-names: Daiguo
+    - family-names: Zeng
+      given-names: Delu
+

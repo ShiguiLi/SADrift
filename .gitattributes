@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+
+
+# Keep Git-tracked license text and frozen source bytes stable.
+LICENSE text eol=lf
+src/sadrift/_sit_backend/algorithm/__init__.py -text
+src/sadrift/_sit_backend/SiT_LICENSE.txt -text

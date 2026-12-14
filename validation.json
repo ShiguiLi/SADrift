@@ -1,0 +1,90 @@
+{
+  "release": "0.2.0",
+  "date": "2026-12-14",
+  "scope": "SiT-XL/2 ImageNet-256",
+  "status": "PASS",
+  "installation": {
+    "portable_command": "python -m pip install -e .",
+    "executed_command": "python -m pip --python <isolated-venv-python> install --no-cache-dir --no-deps --no-build-isolation -e .",
+    "editable": true,
+    "fresh_local_virtual_environment": false,
+    "dependency_source": "existing local cache",
+    "offline": true,
+    "global_packages_changed": false,
+    "distribution": "sadrift-interface",
+    "one_namespace": "sadrift",
+    "isolated_local_virtual_environment": true
+  },
+  "environment": {
+    "python": "3.12.10",
+    "torch": "2.7.0+cpu",
+    "device": "CPU"
+  },
+  "public_interface": {
+    "default": "SADrift (deterministic)",
+    "stochastic_switch": "use_ou=True",
+    "entry_points": [
+      "sadrift",
+      "sadrift.sit",
+      "sadrift.heun_stage"
+    ]
+  },
+  "numerical_provenance": {
+    "frozen_modules": 18,
+    "changes": "Namespace import rewrites only; original bytes reconstructible",
+    "observation_tap": "Exact class-source equality with historical source; version-independent SHA256"
+  },
+  "historical_results": {
+    "source": "evaluation/sit_metrics.json",
+    "samples_per_case": 50000,
+    "steps": [
+      5,
+      20
+    ],
+    "new_50k_run_performed": false
+  },
+  "paper_baseline": {
+    "source": "evaluation/heun_paper_reference.json",
+    "new_baseline_run_performed": false
+  },
+  "documentation": {
+    "chart_matches_metrics": true,
+    "chart_footer_removed": true,
+    "neurips_logo_included": true,
+    "readme_uses_steps": true
+  },
+  "license": {
+    "original_unchanged": true,
+    "sha256": "0a8a22bc45492eb3966deb9d81d2132bfb3287d63479710d1ee1c970d4d1c320"
+  },
+  "unit_tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "status": "PASS",
+    "passed": 13,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 4.806,
+    "scope": "SiT equations, historical parity, bypass, OU and rollback"
+  },
+  "examples": {
+    "syntax_and_module_import": "PASS",
+    "help": "PASS",
+    "scripts": [
+      "examples/sit_imagenet256.py",
+      "examples/evaluate_sit.py"
+    ]
+  },
+  "public_tree_scan": {
+    "status": "PASS",
+    "public_files": 57,
+    "python_files": 35,
+    "private_path_matches": 0,
+    "forbidden_artifacts": 0,
+    "frozen_modules_checked": 18,
+    "preserved_original_line_endings": [
+      "src/sadrift/_sit_backend/algorithm/__init__.py"
+    ],
+    "one_installable_namespace": "sadrift",
+    "standalone_archived_variant": false
+  }
+}
